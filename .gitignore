@@ -1,0 +1,71 @@
+# =========================================
+# 🧠 Python & Environment
+# =========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environments
+venv/
+wsl_venv/
+.env/
+.venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# =========================================
+# 🧰 ZenML / MLflow / Experiment Artifacts
+# =========================================
+zenml_store/
+zenml_artifact_store/
+zenml_mlflow/
+
+# ZenML hidden folder
+.zen/
+
+# MLflow experiment logs
+mlruns/
+mlartifacts/
+
+# =========================================
+# 📊 Data & Extracted Data
+# =========================================
+data/
+extracted_data/
+*.csv
+*.xlsx
+*.parquet
+*.json
+*.zip
+*.tar.gz
+
+# =========================================
+# 🧑‍💻 Development / IDE Files
+# =========================================
+# VS Code
+.vscode/
+.history/
+
+# PyCharm / JetBrains
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# =========================================
+# ⚙️ Configuration / Secrets
+# =========================================
+# If your config.yaml contains secrets, comment this line out if you want to push a safe version
+config.yaml
+
+# =========================================
+# 🧩 Build / Distribution
+# =========================================
+build/
+dist/
+*.egg-info/
